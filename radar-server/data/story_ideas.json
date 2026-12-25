@@ -1,37 +1,38 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "project": "SOLSCITY - La Team Fruitee",
   "method": "moteur_narratif_local",
   "ideas": [
     {
       "rank": 1,
-      "title": "La brouette des surprises",
+      "title": "Le grand concours de taloches",
       "characters": [
-        "Banaboum",
+        "Captain Zest",
+        "Fraisibelle",
         "Fraizik",
-        "Vigimelon"
+        "BrocoBoss"
       ],
-      "setting": "Approvisionnement du chantier",
-      "incident": "Banaboum doit organiser plusieurs outils sans encombrer les circulations.",
-      "humor": "Il cherche son pinceau pendant que Fraizik lui montre qu'il le tient deja.",
-      "lesson": "Rangement, circulation et prevention des risques sur le chantier.",
-      "cliffhanger": "Une livraison inattendue arrive.",
+      "setting": "Finition d'un revetement EPDM Boulgom",
+      "incident": "Les deux fraises doivent realiser un motif soigneusement prepare.",
+      "humor": "BrocoBoss organise un concours imaginaire de gestes elegants, sans interrompre le travail.",
+      "lesson": "Precision, coordination et respect des zones de travail.",
+      "cliffhanger": "Un nouveau motif plus complexe est annonce.",
       "origin": "fiction_originale_par_regles",
       "status": "a_valider"
     },
     {
       "rank": 2,
-      "title": "Le malaxeur qui attendait",
+      "title": "La couleur impossible",
       "characters": [
         "Ananix",
-        "Banaboum",
-        "Captain Zest"
+        "Fraisibelle",
+        "Fraizik"
       ],
-      "setting": "Organisation des melanges",
-      "incident": "L'equipe prepare le materiel pour plusieurs petites zones colorees.",
-      "humor": "Banaboum presente un minuscule bac comme s'il s'agissait d'une machine geante.",
-      "lesson": "Choisir un materiel adapte aux quantites et aux operations.",
-      "cliffhanger": "Une nouvelle couleur est demandee.",
+      "setting": "Preparation des motifs EPDM Boulgom",
+      "incident": "Deux fraises imaginent des motifs differents pour le meme espace.",
+      "humor": "Ananix tente de dessiner leurs deux idees sur une feuille beaucoup trop petite.",
+      "lesson": "Preparation des motifs et travail en equipe.",
+      "cliffhanger": "Un nouveau dessin apparait sur le plan.",
       "origin": "fiction_originale_par_regles",
       "status": "a_valider"
     },
@@ -54,33 +55,33 @@
     },
     {
       "rank": 4,
-      "title": "Le mystérieux sac disparu",
+      "title": "La brouette des surprises",
       "characters": [
-        "Captain Zest",
         "Banaboum",
+        "Fraizik",
         "Vigimelon"
       ],
-      "setting": "Preparation du chantier",
-      "incident": "Un sac de materiau semble avoir disparu juste avant le debut du travail.",
-      "humor": "Banaboum accuse une brouette de l'avoir vole. Le sac se trouve finalement dans son propre camion.",
-      "lesson": "Organisation et verification du materiel.",
-      "cliffhanger": "Un bruit etrange provient de la remorque.",
+      "setting": "Approvisionnement du chantier",
+      "incident": "Banaboum doit organiser plusieurs outils sans encombrer les circulations.",
+      "humor": "Il cherche son pinceau pendant que Fraizik lui montre qu'il le tient deja.",
+      "lesson": "Rangement, circulation et prevention des risques sur le chantier.",
+      "cliffhanger": "Une livraison inattendue arrive.",
       "origin": "fiction_originale_par_regles",
       "status": "a_valider"
     },
     {
       "rank": 5,
-      "title": "Le chantier interdit",
+      "title": "Le malaxeur qui attendait",
       "characters": [
-        "Vigimelon",
-        "Captain Zest",
-        "Banaboum"
+        "Ananix",
+        "Banaboum",
+        "Captain Zest"
       ],
-      "setting": "Securisation d'une aire de jeux",
-      "incident": "Un panneau de chantier est mal positionne et provoque une confusion.",
-      "humor": "Banaboum suit les fleches et revient trois fois au meme endroit.",
-      "lesson": "Balisage et controle des acces.",
-      "cliffhanger": "Vigimelon remarque une nouvelle anomalie.",
+      "setting": "Organisation des melanges",
+      "incident": "L'equipe prepare le materiel pour plusieurs petites zones colorees.",
+      "humor": "Banaboum presente un minuscule bac comme s'il s'agissait d'une machine geante.",
+      "lesson": "Choisir un materiel adapte aux quantites et aux operations.",
+      "cliffhanger": "Une nouvelle couleur est demandee.",
       "origin": "fiction_originale_par_regles",
       "status": "a_valider"
     }
