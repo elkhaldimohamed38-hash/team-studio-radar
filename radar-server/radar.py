@@ -1,9 +1,9 @@
 import datetime
 import json
-import os
 import pathlib
 import urllib.request
 import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 
 BASE = pathlib.Path(__file__).resolve().parent
@@ -26,53 +26,72 @@ def collect():
     ).date().isoformat()
 
     data = read_reports()
+    reports = data.setdefault("reports", [])
+
     report = next(
-        (r for r in data["reports"] if r["date"] == today),
+        (r for r in reports if r.get("date") == today),
         None
     )
 
     if report is None:
         report = {"date": today, "items": []}
-        data["reports"].insert(0, report)
+        reports.insert(0, report)
 
     feeds = json.loads(FEEDS.read_text(encoding="utf-8"))
+
     seen = {
-        x.get("url", "")
-        for r in data["reports"]
-        for x in r.get("items", [])
+        item.get("url", "")
+        for previous in reports
+        for item in previous.get("items", [])
     }
+
+    now = datetime.datetime.now(datetime.timezone.utc)
+    added = 0
+    successful_sources = 0
 
     for feed in feeds:
         if not feed.get("enabled", True):
             continue
 
-        url = feed["url"]
+        url = feed.get("url", "")
         if not url.startswith("https://"):
             continue
 
         try:
             request = urllib.request.Request(
-                url, headers={"User-Agent": "Mozilla/5.0"}
+                url,
+                headers={"User-Agent": "Mozilla/5.0"}
             )
-            with urllib.request.urlopen(request, timeout=15) as response:
+
+            with urllib.request.urlopen(
+                request, timeout=15
+            ) as response:
                 xml_data = response.read(2000000)
 
             root = ET.fromstring(xml_data)
+            successful_sources += 1
 
             for item in root.findall(".//item")[:50]:
-                                from email.utils import parsedate_to_datetime
                 published = item.findtext("pubDate", "")
+
                 try:
                     published_at = parsedate_to_datetime(published)
+
                     if published_at.tzinfo is None:
                         continue
-                    age = datetime.datetime.now(
-                        datetime.timezone.utc
-                    ) - published_at
-                    if not datetime.timedelta(0) <= age <= datetime.timedelta(hours=24):
+
+                    age = now - published_at
+
+                    if not (
+                        datetime.timedelta(0)
+                        <= age
+                        <= datetime.timedelta(hours=24)
+                    ):
                         continue
+
                 except (TypeError, ValueError):
                     continue
+
                 title = item.findtext("title", "").strip()
                 link = item.findtext("link", "").strip()
 
@@ -83,24 +102,43 @@ def collect():
                 report["items"].append({
                     "title": title[:200],
                     "source": feed.get("name", "RSS"),
-                    "date": item.findtext("pubDate", ""),
+                    "date": published,
                     "url": link,
-                    "summary": item.findtext("description", "")[:1200],
+                    "summary": item.findtext(
+                        "description", ""
+                    )[:1200],
                     "mechanism": "",
                     "adaptation": "",
                     "saved": False
                 })
+                added += 1
 
         except Exception as error:
-            print("Source indisponible:", feed["name"], error)
+            print(
+                "Source indisponible :",
+                feed.get("name", "RSS"),
+                error
+            )
 
-    data["reports"] = data["reports"][:30]
+    if successful_sources == 0:
+        print("Échec : aucune source accessible")
+        raise RuntimeError("Aucune source RSS accessible")
+
+    data["reports"] = reports[:30]
     DATA.parent.mkdir(parents=True, exist_ok=True)
     DATA.write_text(
-        json.dumps(data, ensure_ascii=False, indent=2),
+        json.dumps(
+            data,
+            ensure_ascii=False,
+            indent=2
+        ),
         encoding="utf-8"
     )
-    print("Rapport enregistré :", today)
+
+    print("Rapport du :", today)
+    print("Sources accessibles :", successful_sources)
+    print("Nouveaux articles :", added)
+    print("Total du rapport :", len(report["items"]))
     return True
 
 
