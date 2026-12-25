@@ -1,4 +1,4 @@
-import osi
+import os
 import datetime
 from zoneinfo import ZoneInfo
 from radar import collect, read_reports
