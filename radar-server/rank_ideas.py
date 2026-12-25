@@ -9,10 +9,12 @@ REPORTS = BASE / "data" / "reports.json"
 OUTPUT = BASE / "data" / "top_ideas.json"
 
 PRIORITIES = {
-    "entraide": 4,
-    "défi": 3,
-    "malentendu": 3,
-    "surprise": 3
+    "entraide": 5,
+    "défi": 4,
+    "malentendu": 5,
+    "surprise": 4,
+    "découverte": 4,
+    "problème à résoudre": 4
 }
 
 
@@ -71,7 +73,10 @@ def rank_ideas():
             if score is not None:
                 candidates.append((score, item))
 
-    candidates.sort(key=lambda entry: entry[0], reverse=True)
+    candidates.sort(
+        key=lambda entry: entry[0],
+        reverse=True
+    )
 
     output = {
         "generated_at": today,
