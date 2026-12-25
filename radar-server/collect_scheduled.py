@@ -1,4 +1,5 @@
-import datetime
+import osi
+mport datetime
 from zoneinfo import ZoneInfo
 from radar import collect, read_reports
 
@@ -7,7 +8,7 @@ def main():
     now = datetime.datetime.now(ZoneInfo("Europe/Paris"))
     today = now.date().isoformat()
 
-    if now.hour < 9:
+    if now.hour < 9 and os.getenv("RADAR_TEST") != "1":
         print("Avant 9 h : collecte reportée")
         return
 
