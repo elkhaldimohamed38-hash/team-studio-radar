@@ -23,6 +23,8 @@ jobs:
           python-version: '3.11'
       - name: Collecter les histoires
         run: python radar-server/collect_scheduled.py
+        env:
+          RADAR_TEST: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
       - name: Enregistrer le rapport
         run: |
           git add radar-server/data/reports.json
