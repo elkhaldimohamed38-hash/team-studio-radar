@@ -574,7 +574,10 @@
           "adaptation": "",
           "saved": false
         }
-      ]
+      ],
+      "sources_expected": 2,
+      "sources_successful": 2,
+      "complete": true
     }
   ]
 }
