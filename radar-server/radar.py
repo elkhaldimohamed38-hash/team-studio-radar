@@ -39,6 +39,14 @@ def collect():
 
     feeds = json.loads(FEEDS.read_text(encoding="utf-8"))
 
+    active_feeds = [
+        feed for feed in feeds
+        if feed.get("enabled", True)
+    ]
+
+    expected_sources = len(active_feeds)
+    successful_sources = 0
+
     seen = {
         item.get("url", "")
         for previous in reports
@@ -47,14 +55,12 @@ def collect():
 
     now = datetime.datetime.now(datetime.timezone.utc)
     added = 0
-    successful_sources = 0
 
-    for feed in feeds:
-        if not feed.get("enabled", True):
-            continue
-
+    for feed in active_feeds:
         url = feed.get("url", "")
+
         if not url.startswith("https://"):
+            print("Adresse RSS invalide :", feed.get("name", "RSS"))
             continue
 
         try:
@@ -120,9 +126,17 @@ def collect():
                 error
             )
 
+    if expected_sources == 0:
+        raise RuntimeError("Aucune source RSS active")
+
     if successful_sources == 0:
-        print("Échec : aucune source accessible")
         raise RuntimeError("Aucune source RSS accessible")
+
+    report["sources_expected"] = expected_sources
+    report["sources_successful"] = successful_sources
+    report["complete"] = (
+        successful_sources == expected_sources
+    )
 
     data["reports"] = reports[:30]
     DATA.parent.mkdir(parents=True, exist_ok=True)
@@ -136,10 +150,13 @@ def collect():
     )
 
     print("Rapport du :", today)
+    print("Sources attendues :", expected_sources)
     print("Sources accessibles :", successful_sources)
     print("Nouveaux articles :", added)
     print("Total du rapport :", len(report["items"]))
-    return True
+    print("Collecte complète :", report["complete"])
+
+    return report["complete"]
 
 
 if __name__ == "__main__":
