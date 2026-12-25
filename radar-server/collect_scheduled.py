@@ -22,13 +22,23 @@ def main():
         None
     )
 
-    if today_report and today_report.get("items"):
-        print("Rapport déjà disponible pour :", today)
-        print("Articles :", len(today_report["items"]))
+    if today_report and today_report.get("complete") is True:
+        print("Collecte complète déjà effectuée :", today)
+        print("Articles :", len(today_report.get("items", [])))
         return
 
-    print("Collecte en cours pour :", today)
-    collect()
+    if today_report:
+        print("Collecte incomplète : nouvelle tentative.")
+    else:
+        print("Premier lancement du jour :", today)
+
+    complete = collect()
+
+    if complete:
+        print("Collecte complète et enregistrée.")
+    else:
+        print("Collecte partielle enregistrée.")
+        print("Nouvelle tentative au prochain lancement.")
 
 
 if __name__ == "__main__":
