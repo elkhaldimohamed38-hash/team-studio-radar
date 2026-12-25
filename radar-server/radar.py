@@ -60,6 +60,19 @@ def collect():
             root = ET.fromstring(xml_data)
 
             for item in root.findall(".//item")[:50]:
+                                from email.utils import parsedate_to_datetime
+                published = item.findtext("pubDate", "")
+                try:
+                    published_at = parsedate_to_datetime(published)
+                    if published_at.tzinfo is None:
+                        continue
+                    age = datetime.datetime.now(
+                        datetime.timezone.utc
+                    ) - published_at
+                    if not datetime.timedelta(0) <= age <= datetime.timedelta(hours=24):
+                        continue
+                except (TypeError, ValueError):
+                    continue
                 title = item.findtext("title", "").strip()
                 link = item.findtext("link", "").strip()
 
