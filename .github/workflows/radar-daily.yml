@@ -32,6 +32,9 @@ jobs:
       - name: Classer les meilleures idees
         run: python radar-server/rank_ideas.py
 
+      - name: Generer les idees originales
+        run: python radar-server/story_engine.py
+
       - name: Creer le rapport lisible
         run: python radar-server/make_report.py
 
@@ -41,6 +44,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add radar-server/data/reports.json
           git add radar-server/data/top_ideas.json
+          git add radar-server/data/story_ideas.json
           git add radar-server/data/rapport_quotidien.md
           if ! git diff --cached --quiet; then
             git commit -m "Mise a jour des rapports Team Studio Radar"
