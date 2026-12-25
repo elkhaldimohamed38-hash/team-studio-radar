@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Collecter les histoires
-        run: python radar-server/collect_scheduled.py --force
+        run: python radar-server/collect_scheduled.py
       - name: Enregistrer le rapport
         run: |
           git add radar-server/data/reports.json
