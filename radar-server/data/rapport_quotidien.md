@@ -16,7 +16,7 @@ Les pistes ci-dessous sont des inspirations génériques à valider, pas des sc�
 
 **Mécanisme :** surprise
 
-**Piste originale :** Une situation apparemment simple réserve un retournement amusant.
+**Piste originale :** Une decouverte inattendue bouleverse le programme de la Team Fruitee. L'equipe doit improviser sans prendre de risques.
 
 **Article :** https://news.google.com/rss/articles/CBMioAFBVV95cUxOWTBUZ2F0MWxzNHF4dE5IanN3RENNODY4Z0xhdWIyc3pKNU04TkpaU3BkUnZZbVg0eElSS2lHRDNZSTFPbFBETFBJc0VDREhBTE1lMmN1VnFKWUkyRlFZTXhvX3lER0lITFlEVjN1c3Y2WUNMZ0tuQzJocjVlX3hoWmxHbmY4SFkyNmFieHRBU0lsY1NRcnhrUlBaaEM4T1pW?oc=5
 
