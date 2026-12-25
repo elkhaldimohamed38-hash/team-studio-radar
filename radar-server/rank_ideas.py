@@ -12,72 +12,80 @@ PRIORITIES = {
     "entraide": 4,
     "défi": 3,
     "malentendu": 3,
-    "surprise": 3,
-    "à examiner": 0
+    "surprise": 3
 }
 
 
-def score_item(item):
-    mechanism = item.get("mechanism", "à examiner")
-    score = PRIORITIES.get(mechanism, 0)
+def score_item(item, now):
+    mechanism = item.get("mechanism", "")
+    adaptation = item.get("adaptation", "")
 
-    if item.get("adaptation"):
-        score += 2
+    if mechanism not in PRIORITIES or not adaptation:
+        return None
 
     try:
         published = parsedate_to_datetime(item.get("date", ""))
-        if published.tzinfo is not None:
-            age = (
-                datetime.datetime.now(datetime.timezone.utc)
-                - published
-            )
-            if datetime.timedelta(0) <= age <= datetime.timedelta(hours=24):
-                score += 2
-    except (TypeError, ValueError):
-        pass
 
-    return score
+        if published.tzinfo is None:
+            return None
+
+        age = now - published
+
+        if not (
+            datetime.timedelta(0)
+            <= age
+            <= datetime.timedelta(hours=24)
+        ):
+            return None
+
+    except (TypeError, ValueError):
+        return None
+
+    return PRIORITIES[mechanism] + 2
 
 
 def rank_ideas():
     if not REPORTS.exists():
-        print("Aucun rapport disponible.")
-        return
+        raise FileNotFoundError("Rapports introuvables")
 
     data = json.loads(REPORTS.read_text(encoding="utf-8"))
     reports = data.get("reports", [])
-
-    if not reports:
-        print("Aucun rapport à classer.")
-        return
-
-    latest = max(
-        reports,
-        key=lambda report: report.get("date", "")
-    )
-
-    candidates = latest.get("items", [])
-    ranked = sorted(
-        candidates,
-        key=score_item,
-        reverse=True
-    )[:10]
 
     today = datetime.datetime.now(
         ZoneInfo("Europe/Paris")
     ).date().isoformat()
 
+    current_report = next(
+        (report for report in reports
+         if report.get("date") == today),
+        None
+    )
+
+    now = datetime.datetime.now(datetime.timezone.utc)
+    candidates = []
+
+    if current_report:
+        for item in current_report.get("items", []):
+            score = score_item(item, now)
+
+            if score is not None:
+                candidates.append((score, item))
+
+    candidates.sort(key=lambda entry: entry[0], reverse=True)
+
     output = {
         "generated_at": today,
-        "report_date": latest.get("date", ""),
+        "report_date": today,
         "method": "classement_par_regles",
         "ideas": []
     }
 
-    for position, item in enumerate(ranked, start=1):
+    for position, (score, item) in enumerate(
+        candidates[:10], start=1
+    ):
         output["ideas"].append({
             "rank": position,
-            "score": score_item(item),
+            "score": score,
             "title": item.get("title", ""),
             "source": item.get("source", ""),
             "date": item.get("date", ""),
@@ -92,9 +100,12 @@ def rank_ideas():
         encoding="utf-8"
     )
 
-    print("Rapport classé :", latest.get("date", ""))
-    print("Idées sélectionnées :", len(ranked))
-    print("Classement enregistré :", OUTPUT.name)
+    print("Rapport du :", today)
+    print("Articles pertinents :", len(candidates))
+    print("Idées sélectionnées :", len(output["ideas"]))
+
+    if not output["ideas"]:
+        print("Aucune idée pertinente aujourd'hui.")
 
 
 if __name__ == "__main__":
