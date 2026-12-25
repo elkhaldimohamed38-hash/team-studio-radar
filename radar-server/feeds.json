@@ -1,27 +1,27 @@
 [
   {
-    "name": "Histoires insolites et entraide",
-    "url": "https://news.google.com/rss/search?q=histoires+insolites+OR+entraide+OR+situation+inattendue+when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+    "name": "Histoires insolites et situations inattendues",
+    "url": "https://news.google.com/rss/search?q=%22histoire+insolite%22+OR+%22situation+inattendue%22+when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
     "enabled": true
   },
   {
-    "name": "Animation et courts metrages",
-    "url": "https://news.google.com/rss/search?q=film+animation+OR+court+metrage+animation+when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+    "name": "Entraide et aventures collectives",
+    "url": "https://news.google.com/rss/search?q=%22entraide%22+OR+%22sauvetage+insolite%22+OR+%22solidarite%22+when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
     "enabled": true
   },
   {
-    "name": "Humour et situations cocasses",
-    "url": "https://news.google.com/rss/search?q=situation+insolite+OR+quiproquo+OR+anecdote+amusante+when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+    "name": "Quiproquos et erreurs amusantes",
+    "url": "https://news.google.com/rss/search?q=%22quiproquo%22+OR+%22erreur+insolite%22+OR+%22malentendu%22+when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
     "enabled": true
   },
   {
-    "name": "Jeux enfants et espaces publics",
-    "url": "https://news.google.com/rss/search?q=aire+de+jeux+OR+jeux+enfants+OR+street+workout+when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+    "name": "Aires de jeux et initiatives originales",
+    "url": "https://news.google.com/rss/search?q=%22aire+de+jeux+insolite%22+OR+%22aire+de+jeux+innovante%22+OR+%22street+workout%22+when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
     "enabled": true
   },
   {
-    "name": "Storytelling et tendances creatives",
-    "url": "https://news.google.com/rss/search?q=storytelling+OR+video+virale+OR+animation+humoristique+when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
+    "name": "Defis et inventions surprenantes",
+    "url": "https://news.google.com/rss/search?q=%22defi+insolite%22+OR+%22invention+surprenante%22+OR+%22solution+ingenieuse%22+when%3A1d&hl=fr&gl=FR&ceid=FR:fr",
     "enabled": true
   }
 ]
