@@ -32,14 +32,18 @@ jobs:
       - name: Classer les meilleures idees
         run: python radar-server/rank_ideas.py
 
+      - name: Creer le rapport lisible
+        run: python radar-server/make_report.py
+
       - name: Enregistrer les rapports
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add radar-server/data/reports.json
           git add radar-server/data/top_ideas.json
+          git add radar-server/data/rapport_quotidien.md
           if ! git diff --cached --quiet; then
-            git commit -m "Mise a jour des rapports et du Top 10 Radar"
+            git commit -m "Mise a jour des rapports Team Studio Radar"
             git push
           else
             echo "Aucune modification a enregistrer."
