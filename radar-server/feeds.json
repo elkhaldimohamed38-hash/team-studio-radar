@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Google Actualités - histoires et scénarios",
+    "url": "https://news.google.com/rss/search?q=histoires+courts+metrages+scenarios&hl=fr&gl=FR&ceid=FR:fr",
+    "enabled": true
+  },
+  {
+    "name": "Google Actualités - animation et storytelling",
+    "url": "https://news.google.com/rss/search?q=animation+storytelling+tendances&hl=fr&gl=FR&ceid=FR:fr",
+    "enabled": true
+  }
+]
