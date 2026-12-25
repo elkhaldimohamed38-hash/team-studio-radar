@@ -22,13 +22,18 @@ def main():
         None
     )
 
-    if today_report and today_report.get("complete") is True:
+    if test_mode:
+        print("TEST MANUEL : collecte forcée.")
+        print("Les anciens articles seront conservés.")
+
+    elif today_report and today_report.get("complete") is True:
         print("Collecte complète déjà effectuée :", today)
         print("Articles :", len(today_report.get("items", [])))
         return
 
-    if today_report:
+    elif today_report:
         print("Collecte incomplète : nouvelle tentative.")
+
     else:
         print("Premier lancement du jour :", today)
 
