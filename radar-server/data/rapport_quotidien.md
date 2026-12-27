@@ -1,6 +1,6 @@
 # Team Studio Radar — Rapport quotidien
 
-**Date du rapport :** 2026-12-27
+**Date du rapport :** 2026-12-28
 
 **Méthode :** classement automatique par règles.
 
