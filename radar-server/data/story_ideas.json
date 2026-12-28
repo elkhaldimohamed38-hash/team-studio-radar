@@ -1,43 +1,10 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "project": "SOLSCITY - La Team Fruitee",
   "method": "moteur_narratif_local",
   "ideas": [
     {
       "rank": 1,
-      "title": "Le grand concours de taloches",
-      "characters": [
-        "Captain Zest",
-        "Fraisibelle",
-        "Fraizik",
-        "BrocoBoss"
-      ],
-      "setting": "Finition d'un revetement EPDM Boulgom",
-      "incident": "Les deux fraises doivent realiser un motif soigneusement prepare.",
-      "humor": "BrocoBoss organise un concours imaginaire de gestes elegants, sans interrompre le travail.",
-      "lesson": "Precision, coordination et respect des zones de travail.",
-      "cliffhanger": "Un nouveau motif plus complexe est annonce.",
-      "origin": "fiction_originale_par_regles",
-      "status": "a_valider"
-    },
-    {
-      "rank": 2,
-      "title": "Le chantier interdit",
-      "characters": [
-        "Vigimelon",
-        "Captain Zest",
-        "Banaboum"
-      ],
-      "setting": "Securisation d'une aire de jeux",
-      "incident": "Un panneau de chantier est mal positionne et provoque une confusion.",
-      "humor": "Banaboum suit les fleches et revient trois fois au meme endroit.",
-      "lesson": "Balisage et controle des acces.",
-      "cliffhanger": "Vigimelon remarque une nouvelle anomalie.",
-      "origin": "fiction_originale_par_regles",
-      "status": "a_valider"
-    },
-    {
-      "rank": 3,
       "title": "Le mystérieux sac disparu",
       "characters": [
         "Captain Zest",
@@ -53,7 +20,7 @@
       "status": "a_valider"
     },
     {
-      "rank": 4,
+      "rank": 2,
       "title": "Le malaxeur qui attendait",
       "characters": [
         "Ananix",
@@ -69,7 +36,7 @@
       "status": "a_valider"
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "La mission du sol noir",
       "characters": [
         "Captain Zest",
@@ -82,6 +49,39 @@
       "humor": "Ananix sort une loupe gigantesque pour examiner une toute petite marque.",
       "lesson": "Controle du support et verification avant de poursuivre les travaux.",
       "cliffhanger": "Captain Zest decouvre un detail inattendu.",
+      "origin": "fiction_originale_par_regles",
+      "status": "a_valider"
+    },
+    {
+      "rank": 4,
+      "title": "La couleur impossible",
+      "characters": [
+        "Ananix",
+        "Fraisibelle",
+        "Fraizik"
+      ],
+      "setting": "Preparation des motifs EPDM Boulgom",
+      "incident": "Deux fraises imaginent des motifs differents pour le meme espace.",
+      "humor": "Ananix tente de dessiner leurs deux idees sur une feuille beaucoup trop petite.",
+      "lesson": "Preparation des motifs et travail en equipe.",
+      "cliffhanger": "Un nouveau dessin apparait sur le plan.",
+      "origin": "fiction_originale_par_regles",
+      "status": "a_valider"
+    },
+    {
+      "rank": 5,
+      "title": "Le grand concours de taloches",
+      "characters": [
+        "Captain Zest",
+        "Fraisibelle",
+        "Fraizik",
+        "BrocoBoss"
+      ],
+      "setting": "Finition d'un revetement EPDM Boulgom",
+      "incident": "Les deux fraises doivent realiser un motif soigneusement prepare.",
+      "humor": "BrocoBoss organise un concours imaginaire de gestes elegants, sans interrompre le travail.",
+      "lesson": "Precision, coordination et respect des zones de travail.",
+      "cliffhanger": "Un nouveau motif plus complexe est annonce.",
       "origin": "fiction_originale_par_regles",
       "status": "a_valider"
     }
