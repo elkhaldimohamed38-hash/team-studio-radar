@@ -6,23 +6,7 @@
 
 Les pistes ci-dessous sont des inspirations génériques à valider, pas des scénarios finalisés.
 
-## 1. « On va trouver une solution pour tout le monde » : à Lannion, l’après-incendie s’organise entre relogement, expertises et entraide - Ouest-France
-
-**Score :** 7
-
-**Source :** Entraide et aventures collectives
-
-**Publication :** Mon, 28 Dec 2026 19:30:07 GMT
-
-**Mécanisme :** entraide
-
-**Piste originale :** Un membre de la Team Fruitee rencontre une difficulte. Les autres cherchent ensemble une solution adaptee et sure.
-
-**Article :** https://news.google.com/rss/articles/CBMiswJBVV95cUxPT013Y2M4WmZ1ZFQ3NC1CRV9ibUpISWdHLTgyRXRYdU9DeEZXZE85SHZqZVJoc3NyNXNLSG5ldUFjNUU0ZHpsb3hlTW5yY29zWHN5SjNQaEw5UVJVR0FyNnBidTBUZmVrUE1sVzF1YUwxMUNHTFItM1lJLXZ2YTdxT0NYQ1dodDZ6OE4wN3lvVHI4UFVyVzRLWS1Sc3lIU0hjSldELTNnSm1ZSHlYQ2NJZXBOZGh4c0Z4NUZsVk1Fcko2UFRiQVhEVXQzMFIzOTNIMjR5bzg0YTlfNmx1SVlnWkZYdzQzTXVRV05BOWRvamE4QjVkYVZTY1ZkRnpYSmtqNG4zTmIwV3FFMDFVT1FscFZlZnk4U0J2TWV6aW1PbW5pclZ0Y2xmRjZnX0RJTG80cS1Z?oc=5
-
----
-
-## 2. À Quimper, « un quiproquo entre historiens » a créé la confusion sur l’origine du nom de la rue Le Déan - Ouest-France
+## 1. À Quimper, « un quiproquo entre historiens » a créé la confusion sur l’origine du nom de la rue Le Déan - Ouest-France
 
 **Score :** 7
 
@@ -38,7 +22,7 @@ Les pistes ci-dessous sont des inspirations génériques à valider, pas des sc�
 
 ---
 
-## 3. À Quimper, « un quiproquo entre historiens » a créé la confusion sur l’origine du nom de la rue Le Déan - maville.com
+## 2. À Quimper, « un quiproquo entre historiens » a créé la confusion sur l’origine du nom de la rue Le Déan - maville.com
 
 **Score :** 7
 
@@ -54,7 +38,7 @@ Les pistes ci-dessous sont des inspirations génériques à valider, pas des sc�
 
 ---
 
-## 4. À Quimper, « un quiproquo entre historiens » a créé la confusion sur l’origine du nom de la rue Le Déan - maville.com
+## 3. À Quimper, « un quiproquo entre historiens » a créé la confusion sur l’origine du nom de la rue Le Déan - maville.com
 
 **Score :** 7
 
