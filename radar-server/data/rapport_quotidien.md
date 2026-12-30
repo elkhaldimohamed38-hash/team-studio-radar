@@ -6,23 +6,7 @@
 
 Les pistes ci-dessous sont des inspirations génériques à valider, pas des scénarios finalisés.
 
-## 1. « Que chacun cultive l’esprit de solidarité et d’entraide » : Arnaud Tanquerel, président du Stade athlétique bayeusain, partage ses vœux - maville.com
-
-**Score :** 7
-
-**Source :** Entraide et aventures collectives
-
-**Publication :** Tue, 29 Dec 2026 14:13:00 GMT
-
-**Mécanisme :** entraide
-
-**Piste originale :** Un membre de la Team Fruitee rencontre une difficulte. Les autres cherchent ensemble une solution adaptee et sure.
-
-**Article :** https://news.google.com/rss/articles/CBMilgJBVV95cUxPRWlHQmt5X3R6NjE2VG1zQmtEOV9JbWFVQ0tLLTFWQ21hTU00MmZ5cUc4bDZYVzNmdjNyV2FtTGREMlJjeTlObWp4NUpFaHhiNmdfTVB3bHUzSlZDaTY2R041SG85cmZwVVVyaGhPa2txMXNNbUZNdm9qa01mNWw2NUFDYUFKVWp2S3FDMkI5VFp3X01BLUE0ZFZtN08zNmtJeFFHS083R1hGSnQ0d2lkOVl4c2FTcHJGeGxyd0hrTEhtWjhnRTFvVnB5WEZaLWt2WlZ0YWdvUVBkcHpzZHROVktRLWJHbHNwbmRjV0dQUGZGRVkxMmtJZlVjdE5Za0ZobXVtNngxZl9jU1NaSXl4bkRibnBjZw?oc=5
-
----
-
-## 2. Max le chien et son histoire insolite au Vatican. - Vietnam.vn
+## 1. Max le chien et son histoire insolite au Vatican. - Vietnam.vn
 
 **Score :** 6
 
