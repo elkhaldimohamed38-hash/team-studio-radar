@@ -1,17 +1,6 @@
 {
-  "generated_at": "2026-12-31",
-  "report_date": "2026-12-31",
+  "generated_at": "2027-01-01",
+  "report_date": "2027-01-01",
   "method": "classement_par_regles",
-  "ideas": [
-    {
-      "rank": 1,
-      "score": 7,
-      "title": "Tri-quiproquo (Episode 250 - Saison 2) - rts.ch",
-      "source": "Quiproquos et erreurs amusantes",
-      "date": "Wed, 30 Dec 2026 23:00:24 GMT",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXo5QnBIOHRkcklzLVNlNDlHempkMW05WXBMVHdrU0sxMTlULVRLcHdzdzlNT2hBUG9xdGdnZGxheGdBSkZIWkg0OUFsRVFNMkcwS0V6X21qSEt1OE9sM3p4S1hBaHVRZTBkeFZsdEpKS18xY1JxQTRnWlExZTE0V1djb1I4dEJwbFZlQ3l3ak9OVWc5TEtoNFlvUlIzaXpuZlJpbXNaa096M0NtQjNNbGcySm9SWDJLcmdwa1RXcEZHYnp6aGM5NEV0ZXI?oc=5",
-      "mechanism": "malentendu",
-      "adaptation": "Banaboum interprete une consigne de travers. Le quiproquo declenche une situation comique avant d'etre clarifie."
-    }
-  ]
+  "ideas": []
 }
